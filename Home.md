@@ -1,6 +1,6 @@
 ![Foto 2 - Wiki - Home V2](https://github.com/user-attachments/assets/d79359cb-3521-42ee-8854-5c3315bc693c)
 
-## 1. Bem-vindo(a) à Comunidade de Prática de Acessibilidade
+## Bem-vindo(a) à Comunidade de Prática de Acessibilidade
 
 Este é um espaço de encontro para quem contribui no objetivo de tornar os serviços públicos digitais mais acessíveis, inclusivos e verdadeiramente utilizáveis por todas as pessoas. 
 
