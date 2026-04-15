@@ -9,4 +9,5 @@ A acessibilidade digital em Portugal tem um percurso longo e coletivo. Desde o f
 Este caminho tem sido construído com contributos de técnicos, decisores, académicos, associações e utilizadores. A história da acessibilidade é, acima de tudo, uma história de colaboração e de aprendizagem contínua. 
 
 Este é um espaço vivo e em evolução, pensado para apoiar quem desenha, desenvolve, implementa, gere e/ou avalia serviços digitais. Um lugar para trocar ideias, para aprender com exemplos concretos e contribuir para uma cultura de acessibilidade e usabilidade integradas desde o início, e não como passo final. 
+
 Explore os conteúdos, participe nas discussões e partilhe o que sabe. A acessibilidade e a usabilidade constroem-se em conjunto, e esta comunidade existe para apoiar esse caminho.
