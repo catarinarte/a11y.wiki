@@ -2,9 +2,9 @@
 
 A Acessibilidade Digital garante que todas as pessoas, incluindo cidadãos com diferentes tipos de deficiência, conseguem perceber, compreender, navegar e interagir com sítios web e aplicações móveis, sem obstáculos ou fricção adicional.  
 
-Este princípio é amplamente reforçado pelos recursos do portal acessibilidade.gov.pt, dedicado à promoção de boas práticas para conteúdos digitais inclusivos. 
+Este princípio é amplamente reforçado pelos recursos do portal [acessibilidade.gov.pt](https://www.acessibilidade.gov.pt/), dedicado à promoção de boas práticas para conteúdos digitais inclusivos. 
 
-Em Portugal, o enquadramento legal da acessibilidade está definido no Decreto Lei n.º 83/2018, que transpõe a Diretiva (UE) 2016/2102. Este diploma estabelece que a acessibilidade corresponde ao conjunto de princípios e técnicas a aplicar na conceção, construção e atualização de sítios web e aplicações móveis, garantindo conteúdos mais acessíveis.  
+Em Portugal, o enquadramento legal da acessibilidade está definido no [Decreto Lei n.º 83/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2018-116734769), que transpõe a Diretiva (UE) 2016/2102. Este diploma estabelece que a acessibilidade corresponde ao conjunto de princípios e técnicas a aplicar na conceção, construção e atualização de sítios web e aplicações móveis, garantindo conteúdos mais acessíveis.  
 
 A acessibilidade requer soluções inclusivas que contemplem contextos diversos e necessidades específicas, incluindo: 
 Pessoas com deficiência visual: engloba utilizadores cegos,      com baixa visão ou daltonismo. Para garantir uma utilização plena, é      essencial desenvolver serviços públicos digitais compatíveis com leitores      de ecrã, ampliadores e outras tecnologias de apoio; 
