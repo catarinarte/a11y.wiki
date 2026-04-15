@@ -4,7 +4,7 @@
 
 Este é um espaço de encontro para quem contribui no objetivo de tornar os serviços públicos digitais mais acessíveis, inclusivos e verdadeiramente utilizáveis por todas as pessoas. 
 
-A acessibilidade digital em Portugal tem um percurso longo e coletivo. Desde o final dos anos 90, com os primeiros compromissos públicos para tornar a informação do Estado acessível na Internet, até ao lançamento do acessibilidade.gov.pt como novo pilar da acessibilidade e usabilidade.  
+A acessibilidade digital em Portugal tem um percurso longo e coletivo. Desde o final dos anos 90, com os primeiros compromissos públicos para tornar a informação do Estado acessível na Internet, até ao lançamento do [acessibilidade.gov.pt](https://www.acessibilidade.gov.pt/) como novo pilar da acessibilidade e usabilidade.  
 
 Este caminho tem sido construído com contributos de técnicos, decisores, académicos, associações e utilizadores. A história da acessibilidade é, acima de tudo, uma história de colaboração e de aprendizagem contínua. 
 
