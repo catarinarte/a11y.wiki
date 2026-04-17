@@ -4,7 +4,7 @@
 
 **Se trabalhas com serviços digitais ou simplesmente queres que sejam melhores para toda a gente - este espaço é para ti.**
 
-Não é preciso seres especialista em acessibilidade para estares aqui. Basta teres curiosidade, vontade de aprender, ou algo para partilhar. Designers, developers, gestores de conteúdo, investigadores, utilizadores - toda a gente tem lugar.
+Não é preciso seres especialista em acessibilidade para estares aqui. Basta teres curiosidade, vontade de aprender, ou algo para partilhar. Designers, developers, gestores de conteúdo, investigadores, utilizadores - todos têm lugar.
 
 Portugal tem uma história longa nesta área. Desde o final dos anos 90 que há um esforço real e coletivo para garantir que os serviços do Estado chegam a todas as pessoas. O [acessibilidade.gov.pt](https://www.acessibilidade.gov.pt/) e o [selo.usabilidade.gov.pt](https://selo.usabilidade.gov.pt/) são os capítulos mais recentes dessa história e esta comunidade é o sítio onde ela continua a ser escrita.
 
